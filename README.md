@@ -356,3 +356,7 @@ replays of classic World Cup competitions.
 - [OpenAI Realtime WebRTC guide](https://developers.openai.com/api/docs/guides/realtime-webrtc)
 - [OpenAI text-to-speech guide](https://developers.openai.com/api/docs/guides/text-to-speech)
 - [Solana CLI basics](https://solana.com/docs/intro/installation/solana-cli-basics)
+
+## License
+
+The original application code and documentation by Alfaxad Eyembe are licensed under [MIT + No Claude (MITNC-1.0)](LICENSE). Third-party materials are governed by their respective license terms.
